@@ -31,7 +31,8 @@ A simple and responsive Weather App that allows users to search for real-time we
 
 ## Screenshot
 
-![Weather App Screenshot](images/screenshot.png)
+
+![Weather App Screenshot](images/screenshort.png)
 
 ## Live Demo
 
