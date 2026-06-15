@@ -1,4 +1,4 @@
-﻿# Wheather-App
+
 # Weather App 🌦️
 
 A simple and responsive Weather App that allows users to search for real-time weather information for any city around the world.
