@@ -32,7 +32,7 @@ A simple and responsive Weather App that allows users to search for real-time we
 ## Screenshot
 
 
-![Weather App Screenshot](images/screenshort.png)
+![Weather App Screenshot](images/screenshot.png)
 
 ## Live Demo
 
@@ -42,5 +42,3 @@ Add your live project link here.
 
 1. Clone the repository:
 
-```bash
-git clone https://github.com/your-username/weather-app.git
